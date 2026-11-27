@@ -6,6 +6,34 @@
   <title>Control de Banco de Preguntas</title>
   <link rel="stylesheet" href="styles.css">
   <style>
+    .btn-administradores {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      box-sizing: border-box;
+      max-width: 100%;
+      min-height: 44px;
+      padding: 14px 24px;
+      border: 1px solid #475569;
+      border-radius: 10px;
+      background: #0f172a;
+      color: #f8fafc;
+      font-size: 1.2rem;
+      font-weight: 700;
+      text-decoration: none;
+      box-shadow: 0 4px 12px rgba(15, 23, 42, 0.24);
+    }
+
+    .btn-administradores:hover {
+      background: #1e293b;
+    }
+
+    .btn-administradores:focus-visible {
+      outline: 2px solid var(--primary, #1e3a8a);
+      outline-offset: 3px;
+    }
+
     /* ===== ESTILOS DEL BOTÓN PARPADEANTE ===== */
     .btn-formatos-wrapper {
       display: flex;
@@ -143,6 +171,12 @@
   <!-- Botón 2: SÍLABOS -->
   <a href="https://drive.google.com/drive/folders/1DSpvlMqJBd7Jz13p3eTsV6aJHx_p49E7?usp=drive_link" target="_blank" class="btn-formatos">
     📁 SÍLABOS DE TODOS LOS CURSOS
+  </a>
+  <a class="btn-administradores"
+     href="https://drive.google.com/drive/folders/1h4gZiloP60Q74IJND4sTFi6ncv7eggIJ"
+     target="_blank" rel="noopener noreferrer">
+    <span aria-hidden="true">🔒</span>
+    Administradores
   </a>
 
 </div>
